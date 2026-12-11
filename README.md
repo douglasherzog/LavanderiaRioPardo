@@ -6,7 +6,7 @@ Você abre uma pequena lavanderia com uma lavadora doméstica de 13 kg e uma sec
 
 ## Jogar
 
-👉 **https://douglasherzog.github.io/lavanderiariopardo/**
+👉 **https://douglasherzog.github.io/LavanderiaRioPardo/**
 
 Funciona no navegador do computador e do celular, sem instalar nada.
 
